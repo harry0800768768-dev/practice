@@ -176,7 +176,7 @@ class QuantPortfolioEngine_V5:
 # 🚀 實戰執行區 (Execution)
 # ==========================================
 if __name__ == "__main__":
-    MY_EQUITY = 3000000 
+    MY_EQUITY = 100000
     MAX_LEV = 3.0        
     
     # 這裡可以自由加入你的其他個股
